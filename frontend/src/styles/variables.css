@@ -1,0 +1,88 @@
+/* ============================================
+   CropSight Design System — CSS Custom Properties
+   ============================================ */
+
+:root {
+  /* --- Color Palette --- */
+  --color-bg-primary:    #F6F8F7;
+  --color-bg-card:       #FFFFFF;
+  --color-bg-hover:      #F0F4F2;
+
+  --color-sidebar-bg:    #0E1512;
+  --color-sidebar-text:  #A8B8AF;
+  --color-sidebar-active-bg: #1A2E21;
+  --color-sidebar-active-text: #FFFFFF;
+  --color-sidebar-border: rgba(255,255,255,0.06);
+
+  --color-accent:        #1A7C3F;
+  --color-accent-light:  #EBF5EF;
+  --color-accent-dark:   #145C2F;
+  --color-accent-hover:  #158034;
+
+  --color-warning:       #8B6914;
+  --color-warning-light: #FEF8EC;
+  --color-warning-border:#E6C84A;
+
+  --color-danger:        #B91C1C;
+  --color-danger-light:  #FEF2F2;
+
+  --color-confidence-high:   #1A7C3F;
+  --color-confidence-medium: #8B6914;
+  --color-confidence-low:    #B91C1C;
+
+  --color-text-primary:  #0D1B12;
+  --color-text-secondary:#4A6358;
+  --color-text-muted:    #8FA898;
+  --color-text-label:    #6B8C78;
+
+  --color-border:        #E2EAE6;
+  --color-border-focus:  #1A7C3F;
+
+  /* --- Spacing --- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* --- Radius --- */
+  --radius-sm:  6px;
+  --radius-md:  10px;
+  --radius-lg:  14px;
+  --radius-xl:  18px;
+  --radius-full: 9999px;
+
+  /* --- Shadows --- */
+  --shadow-sm:  0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md:  0 4px 12px rgba(0,0,0,0.08), 0 2px 4px rgba(0,0,0,0.04);
+  --shadow-lg:  0 8px 24px rgba(0,0,0,0.10), 0 4px 8px rgba(0,0,0,0.04);
+  --shadow-green: 0 4px 16px rgba(26,124,63,0.25);
+
+  /* --- Typography --- */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  --text-xs:   11px;
+  --text-sm:   13px;
+  --text-base: 15px;
+  --text-lg:   17px;
+  --text-xl:   20px;
+  --text-2xl:  24px;
+  --text-3xl:  30px;
+
+  --weight-normal:   400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+  --weight-bold:     700;
+
+  /* --- Transitions --- */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.2s ease;
+  --transition-slow: 0.35s ease;
+
+  /* --- Sidebar width --- */
+  --sidebar-width: 230px;
+}

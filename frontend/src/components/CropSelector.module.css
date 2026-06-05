@@ -1,0 +1,69 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 10px 14px;
+  border-radius: var(--radius-lg);
+  border: 1.5px solid var(--color-border);
+  background: var(--color-bg-card);
+  cursor: pointer;
+  transition: border-color var(--transition-base), box-shadow var(--transition-base), transform var(--transition-base);
+  text-align: center;
+}
+
+.card:hover {
+  border-color: #C5D5CC;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.cardActive {
+  border-color: var(--crop-color, var(--color-accent));
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--crop-color, var(--color-accent)) 15%, transparent);
+}
+
+.iconWrap {
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-md);
+  background: var(--color-bg-hover);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition-base);
+}
+
+.iconWrapActive {
+  background: color-mix(in srgb, var(--crop-color, var(--color-accent)) 12%, white);
+}
+
+.cropLabel {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-secondary);
+  transition: color var(--transition-base);
+}
+
+.cropLabelActive {
+  font-weight: var(--weight-bold);
+}
+
+.check {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}

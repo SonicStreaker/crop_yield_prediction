@@ -1,0 +1,67 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.3px;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* Confidence variants */
+.high {
+  background: var(--color-accent-light);
+  color: var(--color-confidence-high);
+}
+.high .dot {
+  background: var(--color-confidence-high);
+}
+
+.medium {
+  background: var(--color-warning-light);
+  color: var(--color-confidence-medium);
+}
+.medium .dot {
+  background: var(--color-confidence-medium);
+}
+
+.low {
+  background: var(--color-danger-light);
+  color: var(--color-confidence-low);
+}
+.low .dot {
+  background: var(--color-confidence-low);
+}
+
+/* Validation variants */
+.valid {
+  background: var(--color-accent-light);
+  color: var(--color-confidence-high);
+}
+.valid .dot {
+  background: var(--color-confidence-high);
+}
+
+.warning {
+  background: var(--color-warning-light);
+  color: var(--color-confidence-medium);
+}
+.warning .dot {
+  background: var(--color-confidence-medium);
+}
+
+.default {
+  background: #F0F4F2;
+  color: var(--color-text-secondary);
+}
+.default .dot {
+  background: var(--color-text-muted);
+}
